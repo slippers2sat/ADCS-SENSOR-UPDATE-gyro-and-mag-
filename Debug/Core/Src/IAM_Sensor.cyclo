@@ -1,0 +1,15 @@
+../Core/Src/IAM_Sensor.c:13:9:whoAmI	1
+../Core/Src/IAM_Sensor.c:21:6:readRegisters	1
+../Core/Src/IAM_Sensor.c:26:6:IAM_SPI_Read	1
+../Core/Src/IAM_Sensor.c:34:6:IAM_CS	1
+../Core/Src/IAM_Sensor.c:38:5:IAM_begin	2
+../Core/Src/IAM_Sensor.c:80:6:writeRegister	1
+../Core/Src/IAM_Sensor.c:85:6:IAM_SPI_Write	2
+../Core/Src/IAM_Sensor.c:96:9:SPIx_WriteRead	2
+../Core/Src/IAM_Sensor.c:107:6:IAM20380_SetDLPFBandwidth	1
+../Core/Src/IAM_Sensor.c:115:6:IAM_writeGyroFullScaleRange	5
+../Core/Src/IAM_Sensor.c:154:6:IAM_calibrateGyro	3
+../Core/Src/IAM_Sensor.c:184:6:IAM20380_GetData	1
+../Core/Src/IAM_Sensor.c:209:6:IAM_calcAttitude	1
+../Core/Src/IAM_Sensor.c:217:6:IAM_readProcessedData	1
+../Core/Src/IAM_Sensor.c:262:9:IAM20380_ReadReg	1

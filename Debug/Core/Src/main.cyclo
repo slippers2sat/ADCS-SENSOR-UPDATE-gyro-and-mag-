@@ -1,0 +1,16 @@
+../Core/Src/main.c:122:6:encode_int16_to_uint8	2
+../Core/Src/main.c:130:6:Flash_ReadJEDEC	1
+../Core/Src/main.c:138:6:process_uart_data	2
+../Core/Src/main.c:155:6:HAL_UART_RxCpltCallback	7
+../Core/Src/main.c:202:5:main	3
+../Core/Src/main.c:352:6:SystemClock_Config	3
+../Core/Src/main.c:398:13:MX_SPI2_Init	2
+../Core/Src/main.c:436:13:MX_SPI4_Init	2
+../Core/Src/main.c:474:13:MX_TIM1_Init	10
+../Core/Src/main.c:561:13:MX_TIM3_Init	9
+../Core/Src/main.c:632:13:MX_UART7_Init	2
+../Core/Src/main.c:665:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:698:13:MX_USART3_UART_Init	2
+../Core/Src/main.c:729:13:MX_DMA_Init	1
+../Core/Src/main.c:747:13:MX_GPIO_Init	1
+../Core/Src/main.c:812:6:Error_Handler	1
