@@ -153,9 +153,3 @@ Please avoid committing generated IDE build artifacts unless they are intentiona
 This project is open source and released under the MIT License.
 
 See the [LICENSE](./LICENSE) file for details.
-
-## Acknowledgements
-
-- Antarikchya Pratisthan Nepal
-- STMicroelectronics for the STM32F4 HAL and CMSIS libraries
-- Contributors to the IAM-20380, MMC5983MA, and serial flash drivers used by this firmware
